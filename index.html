@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#1b1b1d">
+	<title>The Barber · Barbería en Av. Valentín Vergara 3200</title>
+	<meta name="description" content="Cortes clásicos y modernos, barba y perfilado con navaja. Reservá tu turno online en un minuto.">
+	<meta property="og:image" content="carrusel-20261223-479367c90c.jpg">	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="sitio.css">
+</head>
+<body>
+
+<header class="top" id="top">
+	<div class="wrap">
+		<a class="marca" href="#inicio">
+			<img class="logo" src="logo-20261223-8493951f11.png" alt="The Barber">		</a>
+		<button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+			<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+		</button>
+		<nav class="nav" id="nav" aria-label="Secciones">
+			<a href="#nosotros">Nosotros</a>
+			<a href="#servicios">Servicios</a>
+			<a href="#horarios">Horarios</a>
+			<a href="#galeria">Galería</a>			<a href="#contacto">Contacto</a>
+			<a class="btn" href="reservar.html">Reservar turno</a>		</nav>
+	</div>
+</header>
+
+<main>
+
+	<section class="hero" id="inicio" aria-roledescription="carrusel" aria-label="Portada">
+
+					<div class="slide on" aria-hidden="false">
+				<img src="carrusel-20261223-479367c90c.jpg" alt="Cliente en el sillón (prueba)" fetchpriority="high">
+			</div>
+					<div class="slide" aria-hidden="true">
+				<img src="carrusel-20261223-f49b15d8dd.jpg" alt="Sillón de barbero (prueba)" loading="lazy">
+			</div>
+					<div class="slide" aria-hidden="true">
+				<img src="carrusel-20261223-cd52f1712e.jpg" alt="Recorte de barba (prueba)" loading="lazy">
+			</div>
+		
+		
+		<div class="wrap">
+			<h1>Tu corte, a tu manera</h1>
+			<p class="bajada">Cortes clásicos y modernos, barba y perfilado con navaja. Reservá tu turno online en un minuto.</p>
+			<div class="datos">
+				<span>Av. Valentín Vergara 3200</span>									<a href="tel:1171022849">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+						11 7102-2849					</a>
+							</div>
+
+			<div class="acciones">
+				<a class="btn" href="reservar.html">Reservar turno</a>				<a class="btn linea" href="#servicios">Ver servicios y precios</a>
+			</div>
+		</div>
+
+					<button class="flecha izq" id="slPrev" aria-label="Foto anterior"><svg width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M40 8H2M9 1 2 8l7 7"/></svg></button>
+			<button class="flecha der" id="slNext" aria-label="Foto siguiente"><svg width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 8h38M31 1l7 7-7 7"/></svg></button>
+			<div class="puntos" role="tablist" aria-label="Elegir foto">
+				<button class="on" data-i="0" aria-label="Foto 1"></button><button class="" data-i="1" aria-label="Foto 2"></button><button class="" data-i="2" aria-label="Foto 3"></button>			</div>
+			</section>
+
+	<div class="barra-roja" aria-hidden="true"></div>
+
+	<section class="seccion" id="nosotros">
+		<div class="wrap sobre">
+			<div class="cabeza">
+				<div class="fantasma" aria-hidden="true">The Barber</div>
+				<h2>Barbería de barrio, oficio de verdad</h2>
+			</div>
+			<div class="texto">
+				<p>Trabajamos con tiempo para cada cliente: escuchamos lo que querés, te asesoramos y terminamos cada corte a mano. Toalla caliente, navaja y buena charla incluidas.</p>
+				
+				<div style="margin-top:2rem"><a class="btn" href="reservar.html">Reservar turno</a></div>			</div>
+		</div>
+	</section>
+
+	<section class="seccion" id="servicios" style="padding-top:0">
+		<div class="wrap">
+			<div class="cabeza">
+				<div class="fantasma" aria-hidden="true">Servicios</div>
+				<h2>Lo que hacemos</h2>
+				<p>Precios finales. El tiempo es lo que dura el turno en el sillón.</p>
+			</div>
+
+							<div class="servicios">
+											<article class="servicio">
+							<div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="36" r="5"/><circle cx="28" cy="36" r="5"/><path d="M15.5 32.5 38 8M24.5 32.5 10 10"/></svg></div>
+							<h3>Corte</h3>
+							<p>Corte con máquina y tijera, lavado incluido.</p>							<div class="precio">$8.000 <span>/ 30 min</span></div>
+						</article>
+											<article class="servicio">
+							<div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="36" r="5"/><circle cx="24" cy="36" r="5"/><path d="M15 32 34 8M21 32 8 12"/><path d="M36 24l6 4-8 12"/></svg></div>
+							<h3>Corte + Barba</h3>
+							<p>Corte completo y perfilado de barba.</p>							<div class="precio">$12.000 <span>/ 45 min</span></div>
+						</article>
+											<article class="servicio">
+							<div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 30 34 8l8 6-26 22H6z"/><path d="M16 36v6h-6"/><path d="M14 30l6-5"/></svg></div>
+							<h3>Barba</h3>
+							<p>Perfilado y arreglo de barba con navaja.</p>							<div class="precio">$5.000 <span>/ 20 min</span></div>
+						</article>
+											<article class="servicio">
+							<div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="8" rx="2"/><path d="M10 22v12M15 22v10M20 22v12M25 22v10M30 22v12M35 22v10"/></svg></div>
+							<h3>Corte niño</h3>
+							<p>Hasta 12 años.</p>							<div class="precio">$6.500 <span>/ 30 min</span></div>
+						</article>
+											<article class="servicio">
+							<div class="ico"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6c6 9 12 15 12 23a12 12 0 0 1-24 0c0-8 6-14 12-23z"/><path d="M18 30a6 6 0 0 0 6 6"/></svg></div>
+							<h3>Color / Decoloración</h3>
+							<p>Consultar antes por el resultado buscado.</p>							<div class="precio">$20.000 <span>/ 90 min</span></div>
+						</article>
+									</div>
+			
+			<div class="centro-cta"><a class="btn" href="reservar.html">Elegir servicio y reservar</a></div>		</div>
+	</section>
+
+	<section class="seccion franja" id="horarios">
+		<div class="fondo" aria-hidden="true"><img src="galeria-20261223-ba45afef80.jpg" alt="" loading="lazy"></div>		<div class="wrap">
+			<div>
+				<h2>Nuestro equipo</h2>
+									<p class="muted" style="margin-top:.9rem">Elegí con quién atenderte al reservar, o dejá que te toque el primero libre.</p>
+					<ul class="equipo-lista">
+						<li>Candela</li><li>Lihuel</li><li>Valeria</li>					</ul>
+								<a class="btn" href="reservar.html">Reservar turno</a>			</div>
+			<div>
+				<h2>Horarios</h2>
+				<table class="horario">
+					<caption class="muted" style="text-align:left;caption-side:bottom;padding-top:.9rem;font-size:.9rem">Feriados y días especiales: los vas a ver al reservar.</caption>
+					<tbody>
+													<tr class="">
+								<th scope="row">Lunes</th>
+								<td class="">10:00 a 13:00 y 16:00 a 21:00</td>
+							</tr>
+													<tr class="">
+								<th scope="row">Martes</th>
+								<td class="">10:00 a 13:00 y 16:00 a 21:00</td>
+							</tr>
+													<tr class="hoy">
+								<th scope="row">Miércoles</th>
+								<td class="">10:00 a 13:00 y 16:00 a 21:00</td>
+							</tr>
+													<tr class="">
+								<th scope="row">Jueves</th>
+								<td class="">10:00 a 13:00 y 16:00 a 21:00</td>
+							</tr>
+													<tr class="">
+								<th scope="row">Viernes</th>
+								<td class="">10:00 a 21:00</td>
+							</tr>
+													<tr class="">
+								<th scope="row">Sábado</th>
+								<td class="">10:00 a 21:00</td>
+							</tr>
+													<tr class="">
+								<th scope="row">Domingo</th>
+								<td class="">16:00 a 21:00</td>
+							</tr>
+											</tbody>
+				</table>
+			</div>
+		</div>
+	</section>
+
+			<section class="seccion" id="galeria">
+			<div class="wrap">
+				<div class="cabeza">
+					<div class="fantasma" aria-hidden="true">Galería</div>
+					<h2>Trabajos y el local</h2>
+				</div>
+				<div class="galeria">
+																<button type="button" class="g-grande" data-i="0" aria-label="Ampliar foto: Corte a tijera (prueba)">
+							<img src="galeria-20261223-ba45afef80.jpg" alt="Corte a tijera (prueba)" loading="lazy">
+						</button>
+											<button type="button" class="" data-i="1" aria-label="Ampliar foto: Herramientas del oficio (prueba)">
+							<img src="galeria-20261223-3484cfe009.jpg" alt="Herramientas del oficio (prueba)" loading="lazy">
+						</button>
+											<button type="button" class="" data-i="2" aria-label="Ampliar foto: Secado y peinado (prueba)">
+							<img src="galeria-20261223-1672b446e4.jpg" alt="Secado y peinado (prueba)" loading="lazy">
+						</button>
+											<button type="button" class="" data-i="3" aria-label="Ampliar foto: El local (prueba)">
+							<img src="galeria-20261223-683f138ef2.jpg" alt="El local (prueba)" loading="lazy">
+						</button>
+											<button type="button" class="" data-i="4" aria-label="Ampliar foto: Terminación con navaja (prueba)">
+							<img src="galeria-20261223-f517421196.jpg" alt="Terminación con navaja (prueba)" loading="lazy">
+						</button>
+											<button type="button" class="g-ancho4" data-i="5" aria-label="Ampliar foto: Corte clásico (prueba)">
+							<img src="galeria-20261223-edff3ecf40.jpg" alt="Corte clásico (prueba)" loading="lazy">
+						</button>
+									</div>
+			</div>
+		</section>
+
+		<dialog class="visor" id="visor" aria-label="Foto ampliada">
+			<div class="visor-in">
+				<button class="cerrar" id="vCerrar" aria-label="Cerrar"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+				<button class="flecha izq" id="vPrev" aria-label="Foto anterior" style="display:block"><svg width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M40 8H2M9 1 2 8l7 7"/></svg></button>
+				<img id="vImg" src="" alt="">
+				<p id="vTxt"></p>
+				<button class="flecha der" id="vNext" aria-label="Foto siguiente" style="display:block"><svg width="40" height="16" viewBox="0 0 40 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 8h38M31 1l7 7-7 7"/></svg></button>
+			</div>
+		</dialog>
+	
+			<section class="llamado">
+			<div class="wrap">
+				<h2>Reservá tu turno online</h2>
+				<a class="btn" href="reservar.html">Reservar turno</a>
+			</div>
+		</section>
+	
+</main>
+
+
+<footer class="pie" id="contacto">
+
+					<div class="mapa">
+			<iframe data-src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1s-34.788719,-58.218092!6i16!3m1!1ses!5m1!1ses" title="Mapa: cómo llegar a The Barber" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+			<div class="wrap mapa-wrap">
+				<div class="mapa-card">
+					<h3>Cómo llegar</h3>
+					<p class="mapa-dir">Av. Valentín Vergara 3200</p>											<p class="estado cerrado" title="Según el horario habitual"><span class="punto" aria-hidden="true"></span>Cerrado, abre hoy a las 10:00</p>
+										<div class="mapa-acc">
+						<a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-34.788719%2C-58.218092" target="_blank" rel="noopener">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8z"/></svg>Cómo llegar</a>
+						<a class="btn linea" href="https://www.google.com/maps/search/?api=1&amp;query=-34.788719%2C-58.218092" target="_blank" rel="noopener">Abrir en Google Maps</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+	<div class="pie-firma" aria-hidden="true">The Barber</div>
+	<div class="wrap">
+		<div class="cols">
+
+			<div class="col-marca">
+				<a class="marca marca-pie" href="#inicio">
+					<img class="logo" src="logo-20261223-8493951f11.png" alt="The Barber">				</a>
+				<p class="desc">Barbería en Av. Valentín Vergara 3200.</p>
+
+									<p class="estado cerrado" title="Según el horario habitual">
+						<span class="punto" aria-hidden="true"></span>Cerrado, abre hoy a las 10:00					</p>
+				
+									<div class="redes">
+						<a href="https://instagram.com/thebarber.ardora" target="_blank" rel="noopener" aria-label="Instagram"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>												<a href="https://wa.me/5491171022849" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>					</div>
+							</div>
+
+			<nav aria-label="Secciones del sitio">
+				<h3>El sitio</h3>
+				<ul>
+					<li><a href="#nosotros">Nosotros</a></li>
+					<li><a href="#servicios">Servicios y precios</a></li>
+					<li><a href="#horarios">Equipo y horarios</a></li>
+					<li><a href="#galeria">Galería</a></li>					<li><a href="reservar.html">Reservar turno</a></li>				</ul>
+			</nav>
+
+			<div>
+				<h3>Contacto</h3>
+				<ul class="contacto">
+											<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+							<a href="tel:1171022849">11 7102-2849</a></li>
+																<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+							<a href="https://wa.me/5491171022849" target="_blank" rel="noopener">WhatsApp</a></li>
+																<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+							<a href="https://instagram.com/thebarber.ardora" target="_blank" rel="noopener">@thebarber.ardora</a></li>
+																					<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+							<span>Av. Valentín Vergara 3200<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=-34.788719%2C-58.218092" target="_blank" rel="noopener" class="sub">Cómo llegar</a></span></li>
+														</ul>
+			</div>
+
+			<div>
+				<h3>Horario</h3>
+				<dl class="resumen">
+											<div class="hoy">
+							<dt>Lunes a jueves</dt>
+							<dd class="">10:00 a 13:00 y 16:00 a 21:00</dd>
+						</div>
+											<div class="">
+							<dt>Viernes y sábado</dt>
+							<dd class="">10:00 a 21:00</dd>
+						</div>
+											<div class="">
+							<dt>Domingo</dt>
+							<dd class="">16:00 a 21:00</dd>
+						</div>
+									</dl>
+			</div>
+		</div>
+
+		<div class="pie-base">
+			<p>© 2026 The Barber. Todos los derechos reservados.</p>
+			<div class="pie-base-acc">
+				<a href="reservar.html">Reservar turno</a>				<a href="#inicio" class="arriba">Volver arriba
+					<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+			</div>
+		</div>
+	</div>
+</footer>
+
+	<a class="wa" href="https://wa.me/5491171022849" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+		<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+	</a>
+
+<script src="datos.js"></script>
+<script src="sitio.js"></script>
+<script src="hoy.js"></script>
+
+</body>
+</html>
